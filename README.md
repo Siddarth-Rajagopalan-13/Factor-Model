@@ -230,23 +230,10 @@ Useful outputs:
 
 ---
 
-## Testing Contracts
 
-Per project performance standards, unit tests must verify at minimum:
-
-1. Zero-volume days yield `NaN` (or `0`) for Amihud ILLIQ — never `ZeroDivisionError`.
-2. Long–short portfolio weights sum to `0.0` (dollar neutral).
-3. Long-sleeve weights are strictly positive; short-sleeve weights are strictly negative.
-
----
-
-## References (conceptual)
+## References
 
 - Fama, E. F., & French, K. R. (1993). Common risk factors in the returns on stocks and bonds.
-- Carhart, M. M. (1997). On persistence in mutual fund performance.
-- Amihud, Y. (2002). Illiquidity and stock returns: Cross-section and time-series effects.
-- Fama, E. F., & MacBeth, J. D. (1973). Risk, return, and equilibrium: Empirical tests.
-- Newey, W. K., & West, K. D. (1987). A simple, positive semi-definite, heteroskedasticity and autocorrelation consistent covariance matrix.
 
 ---
 
