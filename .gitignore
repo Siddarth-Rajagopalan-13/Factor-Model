@@ -6,6 +6,9 @@ __pycache__/
 # C extensions
 *.so
 
+#DSTORE
+.DS_Store
+
 # Distribution / packaging
 .Python
 build/
@@ -216,3 +219,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+plan.txt
+.cursor/*
+.cursorignore
+PLAN.md
+
+# Market data artifacts (keep directory structure via .gitkeep)
+data/raw/**
+!data/raw/.gitkeep
+data/processed/**
+!data/processed/.gitkeep
+*.parquet
+*.duckdb
+*.db
